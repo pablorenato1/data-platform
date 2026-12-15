@@ -2,7 +2,7 @@
 
 Pipeline de dados que extrai os relatórios de planejamento do DigiSUS (API pública do Ministério da Saúde), carrega os dados brutos no Databricks e os modela com dbt. O objetivo final é exportar os marts em Parquet para um site estático.
 
-**Site:** `<em breve>`
+Acesse o site: [BroadHub](https://broadhub.com.br/)
 
 ## Arquitetura
 
